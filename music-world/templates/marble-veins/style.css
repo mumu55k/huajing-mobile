@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "MV WenKai";
+  src: url("assets/fonts/mv-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.mv-root {
+  background: #f2efe8;
+}

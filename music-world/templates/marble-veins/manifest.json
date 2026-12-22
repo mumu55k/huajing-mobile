@@ -1,0 +1,1 @@
+{"templateId":"marble-veins","name":"卡拉拉云石","version":"1.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["marble.js","template.js"],"styles":["style.css"],"fonts":[{"family":"MV WenKai","file":"assets/fonts/mv-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部 + 拉丁字母；繁体字逐字回落系统楷体","sample":"日光掠过云石脉络留下一行诗"}]}

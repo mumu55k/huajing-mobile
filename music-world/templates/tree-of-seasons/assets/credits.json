@@ -1,0 +1,19 @@
+{
+  "artwork": "gardenia.jpg",
+  "collection": "NC State Extension Plant Toolbox",
+  "license": "Creative Commons Attribution 4.0 International",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Cropped and masked blossoms, buds and foliage, rotated, rescaled and color-graded for a nocturnal composite with illustrated branches and selective focus.",
+  "photographs": [
+    {
+      "creator": "Cathy Dewitt",
+      "source": "https://plants.ces.ncsu.edu/plants/gardenia-jasminoides/",
+      "titles": ["Flower and Leaves (Wake County, NC)", "'Michael' Leaves Close-Up (Warren County, NC)"]
+    },
+    {
+      "creator": "Carol Tierney",
+      "source": "https://plants.ces.ncsu.edu/plants/gardenia-jasminoides-kleims-hardy/",
+      "titles": ["flowers, spring, Durham County, NC", "bud, spring, Durham County, NC"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'CP Sans';
+  src: url('assets/fonts/cp-notosans-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="caustic-pool"] {
+  background: radial-gradient(circle at 50% 38%, #1e424c 0%, #0e242b 74%, #061216 100%);
+}
+
+body[data-template="caustic-pool"] #mw-stage {
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.56);
+}

@@ -1,0 +1,1 @@
+{"templateId":"windmill-bloom","name":"粉色风季","version":"1.2.3","aspect":"adaptive","logicalSize":[900,1200],"maxPixels":1300000,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"windmill-bloom Ink","file":"assets/type.woff2","sample":"风景入歌","license":"Noto Serif SC Light 300 细宋 · SIL OFL 1.1 · assets/OFL.json"}]}

@@ -1,0 +1,1 @@
+(function(a){"use strict";var e=a.MW=a.MW||{};e.templates=e.templates||{};e.templates["lunar-almanac"]={id:"lunar-almanac",name:"月相星历",aspect:"3:4",maxPixels:14e5,create:function(a,t,n){return e.LunarAlmanac.create(a,t,n)}}})(window);

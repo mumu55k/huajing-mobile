@@ -1,0 +1,1 @@
+(function(t){"use strict";var a=t.MW=t.MW||{};a.templates=a.templates||{};a.templates["kinetic-bauhaus"]={create:function(t,e,s){return a.KineticBauhaus.create(t,e,{params:s&&s.params})}}})(window);

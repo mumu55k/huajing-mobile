@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["liquid-mercury"]={create:function(e,r,i){if(!t.LM||typeof t.LM.create!=="function"){throw new Error("liquid-mercury: core engine missing")}return t.LM.create(e,r,i)}}})(window);

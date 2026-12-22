@@ -1,0 +1,1 @@
+(function(e){"use strict";var a=e.MW=e.MW||{};a.templates=a.templates||{};a.templates["botanical-herbarium"]={id:"botanical-herbarium",name:"植物图鉴",aspect:"3:4",maxPixels:14e5,create:function(e,t,i){return a.BotanicalHerbarium.create(e,t,i)}}})(window);

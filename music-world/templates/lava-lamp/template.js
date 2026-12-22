@@ -1,0 +1,1 @@
+(function(a){"use strict";var e=a.MW=a.MW||{};e.templates=e.templates||{};e.templates["lava-lamp"]={id:"lava-lamp",name:"熔岩灯",aspect:"3:4",maxPixels:14e5,create:function(a,t,l){return e.LavaLamp.create(a,t,l)}}})(window);

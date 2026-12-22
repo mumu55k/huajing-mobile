@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "RF-rain-night-Swoop";
+  src: url("assets/refrain-swoop.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "RN Sans";
+  font-weight: 900;
+  src: url("assets/fonts/rn-notosans-bold.woff2") format("woff2");
+  font-display: block;
+}
+body[data-template="rain-night"] {
+  background: radial-gradient(ellipse at 50% 40%, #0d1a22 0%, #060a0d 70%, #020304 100%);
+}

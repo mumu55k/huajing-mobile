@@ -1,0 +1,1 @@
+{"templateId":"infinite-piano","name":"无尽琴环","version":"1.3.1","aspect":"adaptive","logicalSize":[900,1200],"maxPixels":1300000,"scripts":["instrument.js","score.js","lyrics.js","template.js"],"styles":["style.css"],"fonts":[{"family":"Piano Song","file":"assets/serif.woff2","license":"Noto Serif SC · SIL OFL 1.1，沿用日光竖琴字库，见 assets/OFL.json","sample":"月光落在黑白之间"}]}

@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["dawn-pavilion"]={create:function(e,n,i){if(!t.DP||typeof t.DP.create!=="function")throw new Error("dawn-pavilion: engine missing");return t.DP.create(e,n,i)}}})(window);

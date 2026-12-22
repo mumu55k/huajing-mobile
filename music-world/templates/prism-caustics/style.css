@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Pool WenKai";
+  src: url("assets/fonts/pc-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.pool-root {
+  background: #146e8c;
+}

@@ -1,0 +1,1 @@
+(function(t){"use strict";var e=t.MW=t.MW||{};e.templates=e.templates||{};e.templates["tide-writing"]={create:function(t,a,i){return e.TideWriting.create(t,a,{params:i&&i.params})}}})(window);

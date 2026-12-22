@@ -1,0 +1,8 @@
+@font-face {
+  font-family: "DP Serif";
+  src: url("assets/fonts/dp-serif.woff2") format("woff2");
+  font-display: block;
+}
+body[data-template="dawn-pavilion"] {
+  background: #07080b;
+}

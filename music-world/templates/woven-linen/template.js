@@ -1,0 +1,1 @@
+(function(e){"use strict";var n=e.MW=e.MW||{};n.templates=n.templates||{};n.templates["woven-linen"]={id:"woven-linen",name:"粗纺亚麻",aspect:"3:4",maxPixels:14e5,create:function(e,t,a){return n.WovenLinen.create(e,t,a)}}})(window);

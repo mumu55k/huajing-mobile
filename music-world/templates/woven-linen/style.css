@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "WL WenKai";
+  src: url("assets/fonts/wl-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.wl-root {
+  background: #d8ccb8;
+}

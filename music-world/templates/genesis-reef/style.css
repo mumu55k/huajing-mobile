@@ -1,0 +1,5 @@
+@font-face {
+  font-family: "Reef WenKai";
+  src: url("assets/wenkai.woff2") format("woff2");
+  font-display: swap;
+}

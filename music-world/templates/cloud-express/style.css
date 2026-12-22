@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "CE Black";
+  src: url("assets/ce-black.woff2") format("woff2");
+  font-display: swap;
+}
+body[data-template="cloud-express"] { background: #fff3d8; }
+@font-face {
+  font-family: "CE CJK";
+  src: url("assets/ce-cjk.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "RF-cloud-express-Rush";
+  src: url("assets/refrain-rush.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}

@@ -1,0 +1,1 @@
+{"templateId":"dandelion-drift","name":"蒲公英晚风","version":"1.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["dandelion.js","template.js"],"styles":["style.css"],"fonts":[{"family":"DD WenKai","file":"assets/fonts/dd-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部 + 拉丁字母；繁体字逐字回落系统楷体","sample":"晚风托起蒲公英飘向远方"}]}

@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["caustic-pool"]={create:function(e,c,n){if(!t.CP||typeof t.CP.create!=="function"){throw new Error("caustic-pool: core engine missing")}return t.CP.create(e,c,n)}}})(window);

@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["ukiyo-wave"]={id:"ukiyo-wave",name:"浮世绘浪",aspect:"3:4",maxPixels:14e5,create:function(e,a,i){return t.UkiyoWave.create(e,a,i)}}})(window);

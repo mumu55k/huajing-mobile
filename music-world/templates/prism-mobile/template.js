@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["prism-mobile"]={create:function(e,r,i){if(!t.PM||typeof t.PM.create!=="function"){throw new Error("prism-mobile: core engine missing")}return t.PM.create(e,r,i)}}})(window);

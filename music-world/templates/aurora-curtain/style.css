@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "AC WenKai";
+  src: url("assets/fonts/ac-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.ac-root {
+  background: #040a14;
+}

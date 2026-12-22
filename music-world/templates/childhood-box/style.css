@@ -1,0 +1,21 @@
+@font-face {
+  font-family: "ChbPen";
+  src: url("assets/wenkai.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="childhood-box"] {
+  background: #21130c;
+}
+
+body[data-template="childhood-box"] #mw-stage {
+  background: #21130c;
+}
+@font-face {
+  font-family: "RF-childhood-box-Mochi";
+  src: url("assets/refrain-mochi.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}

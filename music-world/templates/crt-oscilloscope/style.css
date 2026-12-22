@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "CRT WenKai";
+  src: url("assets/fonts/crt-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.crt-root {
+  background: #0d1412;
+}
+@font-face {
+  font-family: "RF-crt-oscilloscope-Pager";
+  src: url("assets/refrain-pager.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}

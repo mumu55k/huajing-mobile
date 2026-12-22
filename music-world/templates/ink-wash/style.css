@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "IW WenKai";
+  src: url("assets/fonts/iw-wenkai.woff2") format("woff2");
+  font-display: block;
+}
+body[data-template="ink-wash"] {
+  background: radial-gradient(ellipse at 50% 42%, #3a352d 0%, #1d1a16 70%, #0e0c0a 100%);
+}
+body[data-template="ink-wash"] #mw-stage {
+  box-shadow: 0 0 0 1px rgba(255, 246, 228, .06), 0 24px 80px rgba(0, 0, 0, .6);
+}

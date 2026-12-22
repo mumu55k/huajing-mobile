@@ -1,0 +1,7 @@
+body[data-template="whale-choir"] { background: #031323; }
+@font-face {
+  font-family: "Whale Long Cang";
+  src: url("assets/long-cang.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}

@@ -1,0 +1,1 @@
+{"templateId":"silk-ribbon","name":"丝绸流韵","version":"1.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["silk.js","template.js"],"styles":["style.css"],"fonts":[{"family":"SR WenKai","file":"assets/fonts/sr-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部 + 拉丁字母；繁体字逐字回落系统楷体","sample":"旋律如香槟丝绸轻轻漾开"}]}

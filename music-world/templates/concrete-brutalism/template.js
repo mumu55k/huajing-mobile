@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["concrete-brutalism"]={id:"concrete-brutalism",name:"安藤清水模",aspect:"3:4",maxPixels:14e5,create:function(e,a,r){return t.ConcreteBrutalism.create(e,a,r)}}})(window);

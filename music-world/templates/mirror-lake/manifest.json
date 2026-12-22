@@ -1,0 +1,1 @@
+{"templateId":"mirror-lake","name":"镜湖晨雾","version":"1.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["mirror.js","template.js"],"styles":["style.css"],"fonts":[{"family":"ML WenKai","file":"assets/fonts/ml-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部 + 拉丁字母；繁体字逐字回落系统楷体","sample":"晨霞落进静湖碎成细细银波"}]}

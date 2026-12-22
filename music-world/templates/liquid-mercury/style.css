@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'LM Sans';
+  src: url('assets/fonts/lm-notosans-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="liquid-mercury"] {
+  background: radial-gradient(circle at 50% 40%, #15141a 0%, #09090d 74%, #030305 100%);
+}
+
+body[data-template="liquid-mercury"] #mw-stage {
+  box-shadow: 0 28px 86px rgba(0, 0, 0, 0.80);
+}

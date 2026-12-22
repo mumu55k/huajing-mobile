@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "SE WenKai";
+  src: url("assets/fonts/se-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.se-root {
+  background: #040508;
+}

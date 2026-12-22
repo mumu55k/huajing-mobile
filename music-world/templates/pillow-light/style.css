@@ -1,0 +1,25 @@
+@font-face {
+  font-family: "Light Marker";
+  src: url("assets/marker.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Light Page";
+  src: url("assets/page.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Light Brush";
+  src: url("assets/brush.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Light Ink";
+  src: url("assets/ink.woff2") format("woff2");
+  font-display: block;
+}
+@font-face {
+  font-family: "Light Joy";
+  src: url("assets/joy.woff2") format("woff2");
+  font-display: block;
+}

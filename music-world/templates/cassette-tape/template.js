@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["cassette-tape"]={id:"cassette-tape",name:"磁带时光",aspect:"3:4",maxPixels:14e5,create:function(e,a,s){return t.CassetteTape.create(e,a,s)}}})(window);

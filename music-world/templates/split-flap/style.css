@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "SF Sans";
+  src: url("assets/fonts/sf-notosans-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="split-flap"] {
+  background: radial-gradient(circle at 50% 38%, #1d1e21 0%, #101114 68%, #07080a 100%);
+}
+
+body[data-template="split-flap"] #mw-stage {
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+}

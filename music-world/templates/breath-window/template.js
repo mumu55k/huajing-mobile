@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["breath-window"]={create:function(e,n,r){if(!t.BW||typeof t.BW.create!=="function")throw new Error("breath-window: engine missing");return t.BW.create(e,n,r)}}})(window);

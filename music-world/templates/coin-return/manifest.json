@@ -1,0 +1,1 @@
+{"templateId":"coin-return","name":"退币","version":"1.0.0","aspect":"3:4","logicalSize":[768,1024],"maxPixels":786432,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"Coin Black","file":"assets/coin.woff2","sample":"退币","license":"Noto Sans CJK JP Black · SIL OFL 1.1 · 字形子集，见 font-license.json"}]}

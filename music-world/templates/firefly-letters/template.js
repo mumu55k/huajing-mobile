@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};function a(e,a,r){return t.FF.create(e,a,{params:r&&r.params})}t.templates=t.templates||{};t.templates["firefly-letters"]={create:a}})(window);

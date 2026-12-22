@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "MZ KuaiLe";
+  src: url("assets/mz-kuaile.ttf") format("truetype");
+  font-display: block;
+}
+
+body[data-template="manga-bubbles"] {
+  background: #f2f0ea;
+}
+
+body[data-template="manga-bubbles"] #mw-stage {
+  box-shadow: 0 24px 72px rgba(0, 0, 0, 0.55);
+}

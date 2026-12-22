@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "KB Sans";
+  src: url("assets/fonts/kb-notosans-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="kinetic-bauhaus"] {
+  background: radial-gradient(circle at 50% 42%, #232220 0%, #111110 70%, #070707 100%);
+}
+
+body[data-template="kinetic-bauhaus"] #mw-stage {
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.68);
+}

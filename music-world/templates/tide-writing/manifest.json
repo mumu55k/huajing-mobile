@@ -1,0 +1,1 @@
+{"templateId":"tide-writing","name":"潮汐写字","version":"2.1.0","aspect":"3:4","logicalSize":[900,1200],"scripts":["tide.js","template.js"],"styles":["style.css"],"fonts":[{"family":"TW WenKai","file":"assets/fonts/tw-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部；繁体字逐字回落系统楷体","sample":"潮水抹平沙上的字"}]}

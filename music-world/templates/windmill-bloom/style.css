@@ -1,0 +1,2 @@
+@font-face { font-family: "windmill-bloom Ink"; src: url("assets/type.woff2") format("woff2"); font-display: swap; }
+body[data-template="windmill-bloom"] { background: #f4ecf5; }

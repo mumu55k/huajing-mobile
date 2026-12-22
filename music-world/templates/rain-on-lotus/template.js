@@ -1,0 +1,1 @@
+(function(t){"use strict";var e=t.MW=t.MW||{};e.templates=e.templates||{};e.templates["rain-on-lotus"]={id:"rain-on-lotus",name:"荷塘雨珠",aspect:"3:4",maxPixels:14e5,create:function(t,n,a){return e.RainOnLotus.create(t,n,a)}}})(window);

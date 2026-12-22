@@ -1,0 +1,2 @@
+@font-face { font-family: "cold-air Ink"; src: url("assets/type.woff2") format("woff2"); font-display: swap; }
+body[data-template="cold-air"] { background: #10213d; }

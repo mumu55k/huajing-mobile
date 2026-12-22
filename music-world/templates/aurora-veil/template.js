@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["aurora-veil"]={create:function(e,r,n){if(!t.AV||typeof t.AV.create!=="function"){throw new Error("aurora-veil: core engine missing")}return t.AV.create(e,r,n)}}})(window);

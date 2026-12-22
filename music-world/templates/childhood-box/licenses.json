@@ -1,0 +1,19 @@
+{
+  "thirdParty": [
+    {
+      "name": "Three.js",
+      "version": "0.170.0",
+      "file": "three.min.js",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2010-2024 Three.js Authors",
+      "source": "https://threejs.org/"
+    },
+    {
+      "name": "LXGW WenKai (霞鹜文楷)",
+      "file": "assets/wenkai.woff2",
+      "license": "SIL Open Font License 1.1",
+      "copyright": "Copyright (c) 2021-2025 LXGW; Copyright (c) 2020 The Klee Project Authors",
+      "source": "https://github.com/lxgw/LxgwWenKai"
+    }
+  ]
+}

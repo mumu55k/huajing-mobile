@@ -1,0 +1,1 @@
+{"templateId":"bamboo-shadow","name":"竹影窗棂","version":"1.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["bamboo.js","template.js"],"styles":["style.css"],"fonts":[{"family":"BS WenKai","file":"assets/fonts/bs-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部 + 拉丁字母；繁体字逐字回落系统楷体","sample":"风过修竹影落桑皮纸窗"}]}

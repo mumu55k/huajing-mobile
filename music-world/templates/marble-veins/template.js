@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["marble-veins"]={id:"marble-veins",name:"卡拉拉云石",aspect:"3:4",maxPixels:14e5,create:function(e,a,n){return t.MarbleVeins.create(e,a,n)}}})(window);

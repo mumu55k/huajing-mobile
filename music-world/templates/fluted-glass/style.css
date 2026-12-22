@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "FG WenKai";
+  src: url("assets/fonts/fg-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.fg-root {
+  background: #131c2b;
+}

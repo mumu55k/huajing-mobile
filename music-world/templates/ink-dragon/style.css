@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Ink Dragon WenKai";
+  src: url("assets/ink-wenkai.woff2") format("woff2");
+  font-display: swap;
+}
+
+body[data-template="ink-dragon"] {
+  background: radial-gradient(ellipse at center, #57412c, #1e1916 75%, #100f0d);
+}
+
+body[data-template="ink-dragon"] #mw-stage {
+  box-shadow: 0 16px 68px #080401b8;
+}

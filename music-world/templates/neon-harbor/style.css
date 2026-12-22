@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "NH WenKai";
+  src: url("assets/fonts/mw-wenkai.woff2") format("woff2");
+  font-display: block;
+}
+body[data-template="neon-harbor"] {
+  background: radial-gradient(ellipse at 50% 40%, #1a0f24 0%, #07060c 70%, #020205 100%);
+}
+body[data-template="neon-harbor"] #mw-stage {
+  box-shadow: 0 0 90px rgba(255, 70, 120, .14), 0 0 40px rgba(60, 200, 255, .08), 0 24px 80px rgba(0, 0, 0, .7);
+}
+@font-face {
+  font-family: "RF-neon-harbor-Tube";
+  src: url("assets/refrain-tube.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}

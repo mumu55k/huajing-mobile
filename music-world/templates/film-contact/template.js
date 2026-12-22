@@ -1,0 +1,1 @@
+(function(t){"use strict";var e=t.MW=t.MW||{};e.templates=e.templates||{};e.templates["film-contact"]={id:"film-contact",name:"胶片印样",aspect:"3:4",maxPixels:14e5,create:function(t,a,c){return e.FilmContact.create(t,a,c)}}})(window);

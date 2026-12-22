@@ -1,0 +1,1 @@
+{"templateId":"last-train","name":"末班回声","version":"1.2.3","aspect":"adaptive","logicalSize":[900,1200],"maxPixels":1300000,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"last-train Ink","file":"assets/type.woff2","sample":"风景入歌","license":"Source Han Sans CN Heavy 子集 · SIL OFL 1.1 · assets/OFL.json"}]}

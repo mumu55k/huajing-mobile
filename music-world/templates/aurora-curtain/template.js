@@ -1,0 +1,1 @@
+(function(a){"use strict";var t=a.MW=a.MW||{};t.templates=t.templates||{};t.templates["aurora-curtain"]={id:"aurora-curtain",name:"极光帷幕",aspect:"3:4",maxPixels:14e5,create:function(a,e,r){return t.AuroraCurtain.create(a,e,r)}}})(window);

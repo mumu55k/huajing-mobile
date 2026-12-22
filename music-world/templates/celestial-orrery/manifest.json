@@ -1,0 +1,1 @@
+{"templateId":"celestial-orrery","name":"太阳系仪","version":"1.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["orrery.js","template.js"],"styles":["style.css"],"fonts":[{"family":"CO WenKai","file":"assets/fonts/co-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部 + 拉丁字母；繁体字逐字回落系统楷体","sample":"星辰按古老的节律缓缓公转"}]}

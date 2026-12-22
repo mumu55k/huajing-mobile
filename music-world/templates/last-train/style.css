@@ -1,0 +1,2 @@
+@font-face { font-family: "last-train Ink"; src: url("assets/type.woff2") format("woff2"); font-display: swap; }
+body[data-template="last-train"] { background: #17172d; }

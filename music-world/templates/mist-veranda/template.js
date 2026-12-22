@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["mist-veranda"]={create:function(e,n,r){if(!t.MV||typeof t.MV.create!=="function"){throw new Error("mist-veranda: core engine missing")}return t.MV.create(e,n,r)}}})(window);

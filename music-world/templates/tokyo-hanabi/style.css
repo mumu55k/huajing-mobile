@@ -1,0 +1,2 @@
+@font-face { font-family: "tokyo-hanabi Song"; src: url("assets/serif.woff2") format("woff2"); font-display: swap; }
+body[data-template="tokyo-hanabi"] { background: #291d49; }

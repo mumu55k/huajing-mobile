@@ -1,0 +1,2 @@
+@font-face { font-family: "blush-hour Ink"; src: url("assets/type.woff2") format("woff2"); font-display: swap; }
+body[data-template="blush-hour"] { background: #885572; }

@@ -1,0 +1,12 @@
+@font-face {
+  font-family: "CB Sans";
+  src: url("assets/fonts/cb-notosans-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: block;
+}
+body[data-template="cloudbreak"] {
+  background: radial-gradient(ellipse at 50% 35%, #1b2433 0%, #0a0d14 65%, #030406 100%);
+}
+body[data-template="cloudbreak"] #mw-stage {
+  box-shadow: 0 0 120px rgba(255, 190, 120, .10), 0 24px 80px rgba(0, 0, 0, .7);
+}

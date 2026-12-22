@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["vintage-radio"]={id:"vintage-radio",name:"胆机调频",aspect:"3:4",maxPixels:14e5,create:function(e,a,i){return t.VintageRadio.create(e,a,i)}}})(window);

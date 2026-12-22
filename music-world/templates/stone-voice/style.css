@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "Stone Press";
+  src: url("assets/press.woff2") format("woff2");
+  font-weight: 900;
+  font-display: swap;
+}
+body[data-template="stone-voice"] { background: #1735e9; }

@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "MW snow-spring R";
+  src: url("assets/R.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "MW snow-spring S";
+  src: url("assets/S.woff2") format("woff2");
+  font-display: swap;
+}

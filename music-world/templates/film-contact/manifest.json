@@ -1,0 +1,1 @@
+{"templateId":"film-contact","name":"胶片印样","version":"1.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["film.js","template.js"],"styles":["style.css"],"fonts":[{"family":"FC WenKai","file":"assets/fonts/fc-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部 + 拉丁字母；繁体字逐字回落系统楷体","sample":"每一帧定格都是时光的底片"}]}

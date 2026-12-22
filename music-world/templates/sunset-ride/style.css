@@ -1,0 +1,16 @@
+@font-face {
+  font-family: "SR Sans";
+  src: url("assets/fonts/sr-notosans-black.woff2") format("woff2");
+  font-weight: 900;
+  font-display: block;
+}
+/* 歌词：回唱 · 逆风冲刺 */
+@font-face {
+  font-family: "RF-sunset-ride-Rush";
+  src: url("assets/refrain-rush.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+body[data-template="sunset-ride"] {
+  background: radial-gradient(ellipse at 50% 30%, #2a1409 0%, #120806 62%, #050202 100%);
+}

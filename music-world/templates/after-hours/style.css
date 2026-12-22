@@ -1,0 +1,2 @@
+@font-face { font-family: "after-hours Ink"; src: url("assets/type.woff2") format("woff2"); font-display: swap; }
+body[data-template="after-hours"] { background: #10213b; }

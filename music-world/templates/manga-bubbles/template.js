@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};function a(e,a,s){var i="templates/manga-bubbles/";var r=t.MB.create(e,a,{base:i,params:s&&s.params});r.resize(e.width,e.height,e.clientWidth,e.clientHeight);return r}t.templates["manga-bubbles"]={create:a}})(window);

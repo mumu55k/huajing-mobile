@@ -1,0 +1,1 @@
+(function(t){"use strict";var e=t.MW=t.MW||{};e.templates=e.templates||{};e.templates["star-trails"]={id:"star-trails",name:"星轨长曝",aspect:"3:4",maxPixels:14e5,create:function(t,a,r){return e.StarTrails.create(t,a,r)}}})(window);

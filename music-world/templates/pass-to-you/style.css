@@ -1,0 +1,6 @@
+@font-face {
+  font-family: 'Pass Black';
+  font-weight: 900;
+  src: url('assets/pass.woff2') format('woff2');
+}
+body[data-template="pass-to-you"] { background: #110f10; }

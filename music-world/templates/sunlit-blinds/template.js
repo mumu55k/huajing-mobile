@@ -1,0 +1,1 @@
+(function(t){"use strict";var e=t.MW=t.MW||{};e.templates=e.templates||{};e.templates["sunlit-blinds"]={create:function(t,a,n){return e.SunlitBlinds.create(t,a,{params:n&&n.params})}}})(window);

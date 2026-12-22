@@ -1,0 +1,1 @@
+(function(t){"use strict";var e=t.MW=t.MW||{};e.templates=e.templates||{};e.templates["prism-caustics"]={id:"prism-caustics",name:"泳池焦散",aspect:"3:4",maxPixels:14e5,create:function(t,s,a){return e.PrismCaustics.create(t,s,a)}}})(window);

@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'MV Sans';
+  src: url('assets/fonts/mv-notosans-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="mist-veranda"] {
+  background: radial-gradient(circle at 50% 34%, #2d3b54 0%, #171f2e 74%, #0c1018 100%);
+}
+
+body[data-template="mist-veranda"] #mw-stage {
+  box-shadow: 0 28px 80px rgba(6, 10, 18, 0.62);
+}

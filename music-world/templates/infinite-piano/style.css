@@ -1,0 +1,2 @@
+@font-face{font-family:"Piano Song";src:url("assets/serif.woff2") format("woff2");font-display:swap;}
+body[data-template="infinite-piano"] { background: #a30811; }

@@ -1,0 +1,1 @@
+{"templateId":"manga-bubbles","name":"漫画气泡","version":"1.0.1","aspect":"3:4","logicalSize":[900,1200],"scripts":["manga.js","template.js"],"styles":["style.css"],"fonts":[{"family":"MZ KuaiLe","file":"assets/mz-kuaile.ttf","license":"SIL OFL 1.1（站酷快乐体）","coverage":"GB2312 简体 + ASCII；繁体字逐字回落系统字体","sample":"分手那天"}]}

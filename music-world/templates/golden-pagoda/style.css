@@ -1,0 +1,2 @@
+@font-face { font-family: "golden-pagoda Song"; src: url("assets/serif.woff2") format("woff2"); font-display: swap; }
+body[data-template="golden-pagoda"] { background: #263e1d; }

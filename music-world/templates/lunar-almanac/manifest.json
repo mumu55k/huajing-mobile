@@ -1,0 +1,1 @@
+{"templateId":"lunar-almanac","name":"月相星历","version":"1.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["lunar.js","template.js"],"styles":["style.css"],"fonts":[{"family":"LA WenKai","file":"assets/fonts/la-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部 + 拉丁字母；繁体字逐字回落系统楷体","sample":"月光替夜色记下今夜"}]}

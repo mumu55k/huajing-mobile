@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["cyanotype-flora"]={id:"cyanotype-flora",name:"蓝晒标本",aspect:"3:4",maxPixels:14e5,create:function(e,a,n){return t.CyanotypeFlora.create(e,a,n)}}})(window);

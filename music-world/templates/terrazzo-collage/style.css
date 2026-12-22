@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "TC WenKai";
+  src: url("assets/fonts/tc-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.tc-root {
+  background: #ede6da;
+}
+@font-face {
+  font-family: "RF-terrazzo-collage-Mochi";
+  src: url("assets/refrain-mochi.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}

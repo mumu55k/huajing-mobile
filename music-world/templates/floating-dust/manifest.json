@@ -1,0 +1,1 @@
+{"templateId":"floating-dust","name":"浮生","version":"1.0.1","aspect":"3:4","logicalSize":[768,1024],"maxPixels":1100000,"scripts":["light.js","template.js"],"styles":["style.css"],"fonts":[{"family":"Dust WenKai","file":"assets/wenkai.woff2","sample":"一粒微尘","license":"MWWenKai, SIL OFL 1.1"}]}

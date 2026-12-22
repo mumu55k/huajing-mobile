@@ -1,0 +1,1 @@
+{"templateId":"forest-glasshouse","name":"林间光隙","version":"1.0.1","aspect":"3:4","logicalSize":[768,1024],"maxPixels":1100000,"scripts":["light.js","template.js"],"styles":["style.css"],"fonts":[{"family":"Glasshouse WenKai","file":"assets/wenkai.woff2","sample":"光落在摊开的书上","license":"LXGW WenKai, SIL Open Font License 1.1，沿用《潮汐写字》所用字库"}]}

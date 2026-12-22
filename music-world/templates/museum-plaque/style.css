@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "MP Sans";
+  src: url("assets/fonts/mp-notosans-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.mp-root {
+  background: #101113;
+}

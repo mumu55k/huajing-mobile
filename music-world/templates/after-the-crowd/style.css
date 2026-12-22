@@ -1,0 +1,6 @@
+@font-face {
+  font-family: "Crowd Song";
+  src: url("assets/serif.woff2") format("woff2");
+  font-display: swap;
+}
+body[data-template="after-the-crowd"] { background: #060c0e; }

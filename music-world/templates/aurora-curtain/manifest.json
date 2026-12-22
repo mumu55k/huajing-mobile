@@ -1,0 +1,1 @@
+{"templateId":"aurora-curtain","name":"极光帷幕","version":"1.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["aurora.js","template.js"],"styles":["style.css"],"fonts":[{"family":"AC WenKai","file":"assets/fonts/ac-wenkai.woff2","license":"SIL OFL 1.1 (LXGW WenKai)","coverage":"GB2312 全部 + 拉丁字母；繁体字逐字回落系统楷体","sample":"极夜尽头光幕缓缓垂落"}]}

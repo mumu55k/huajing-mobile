@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["celestial-orrery"]={id:"celestial-orrery",name:"太阳系仪",aspect:"3:4",maxPixels:14e5,create:function(e,r,a){return t.CelestialOrrery.create(e,r,a)}}})(window);

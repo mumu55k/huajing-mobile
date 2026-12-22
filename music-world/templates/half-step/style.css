@@ -1,0 +1,6 @@
+@font-face {
+  font-family: "Step Serif";
+  src: url("assets/ink.ttf") format("truetype");
+  font-weight: 800;
+}
+body[data-template="half-step"] { background: #f5e9d2; }

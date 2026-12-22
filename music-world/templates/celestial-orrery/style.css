@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "CO WenKai";
+  src: url("assets/fonts/co-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.co-root {
+  background: #080b12;
+}

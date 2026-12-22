@@ -1,0 +1,5 @@
+@font-face {
+  font-family: "SH Serif";
+  src: url("assets/serif.woff2") format("woff2");
+  font-display: swap;
+}

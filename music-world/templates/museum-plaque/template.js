@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["museum-plaque"]={id:"museum-plaque",name:"美术馆极简碑",aspect:"3:4",maxPixels:14e5,create:function(e,u,a){return t.MuseumPlaque.create(e,u,a)}}})(window);

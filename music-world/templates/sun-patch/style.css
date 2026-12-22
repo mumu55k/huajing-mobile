@@ -1,0 +1,6 @@
+@font-face {
+  font-family: "sun-patch";
+  src: url("assets/type.woff2") format("woff2");
+  font-display: swap;
+}
+body[data-template="sun-patch"] {background:#ede1c8;}

@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "SB WenKai";
+  src: url("assets/fonts/sb-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="sunlit-blinds"] {
+  background: radial-gradient(circle at 50% 40%, #2a2723 0%, #171513 70%, #0b0a09 100%);
+}
+
+body[data-template="sunlit-blinds"] #mw-stage {
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.62);
+}

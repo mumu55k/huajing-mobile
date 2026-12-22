@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["fireplace-embers"]={id:"fireplace-embers",name:"壁炉余烬",aspect:"3:4",maxPixels:14e5,create:function(e,a,r){return t.FireplaceEmbers.create(e,a,r)}}})(window);

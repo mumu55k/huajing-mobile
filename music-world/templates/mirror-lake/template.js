@@ -1,0 +1,1 @@
+(function(e){"use strict";var r=e.MW=e.MW||{};r.templates=r.templates||{};r.templates["mirror-lake"]={id:"mirror-lake",name:"镜湖晨雾",aspect:"3:4",maxPixels:14e5,create:function(e,t,a){return r.MirrorLake.create(e,t,a)}}})(window);

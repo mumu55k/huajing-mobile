@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "FF Sans";
+  src: url("assets/fonts/ff-notosans-bold.woff2") format("woff2");
+  font-display: block;
+}
+body[data-template="firefly-letters"] {
+  background: radial-gradient(ellipse at 50% 40%, #0b1426 0%, #050811 70%, #020306 100%);
+}
+body[data-template="firefly-letters"] #mw-stage {
+  box-shadow: 0 0 80px rgba(170, 240, 110, .06), 0 24px 80px rgba(0, 0, 0, .72);
+}

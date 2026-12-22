@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "NT WenKai";
+  src: url("assets/fonts/nt-wenkai.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.nt-root {
+  background: #100d0b;
+}

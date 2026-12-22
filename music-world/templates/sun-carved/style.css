@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'SC Sans';
+  src: url('assets/fonts/sc-notosans-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="sun-carved"] {
+  background: radial-gradient(circle at 46% 36%, #3f3830 0%, #24201c 74%, #141210 100%);
+}
+
+body[data-template="sun-carved"] #mw-stage {
+  box-shadow: 0 28px 78px rgba(10, 8, 6, 0.58);
+}

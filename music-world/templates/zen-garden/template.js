@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["zen-garden"]={id:"zen-garden",name:"枯山水",aspect:"3:4",maxPixels:14e5,create:function(e,n,a){return t.ZenGarden.create(e,n,a)}}})(window);

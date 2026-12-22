@@ -1,0 +1,6 @@
+@font-face {
+  font-family: "River Serif";
+  font-weight: 650;
+  src: url("assets/river.ttf") format("truetype");
+}
+body[data-template="across-the-river"] { background: #102538; }

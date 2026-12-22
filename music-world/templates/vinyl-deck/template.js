@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["vinyl-deck"]={id:"vinyl-deck",name:"黑胶唱盘",aspect:"3:4",maxPixels:14e5,create:function(e,n,a){return t.VinylDeck.create(e,n,a)}}})(window);

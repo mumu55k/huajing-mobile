@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["fluted-glass"]={id:"fluted-glass",name:"长虹玻璃",aspect:"3:4",maxPixels:14e5,create:function(e,s,a){return t.FlutedGlass.create(e,s,a)}}})(window);

@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["paper-cut-forest"]={id:"paper-cut-forest",name:"层叠剪纸",aspect:"3:4",maxPixels:14e5,create:function(e,a,r){return t.PaperCutForest.create(e,a,r)}}})(window);

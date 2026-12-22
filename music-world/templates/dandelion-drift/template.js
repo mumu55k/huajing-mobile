@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["dandelion-drift"]={id:"dandelion-drift",name:"蒲公英晚风",aspect:"3:4",maxPixels:14e5,create:function(e,n,a){return t.DandelionDrift.create(e,n,a)}}})(window);

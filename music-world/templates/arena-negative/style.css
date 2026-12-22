@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "MW arena-negative";
+  src: url("assets/type.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "RF-arena-negative-Skip";
+  src: url("assets/refrain-skip.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}

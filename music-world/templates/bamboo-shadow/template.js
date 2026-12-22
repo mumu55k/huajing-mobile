@@ -1,0 +1,1 @@
+(function(e){"use strict";var a=e.MW=e.MW||{};a.templates=a.templates||{};a.templates["bamboo-shadow"]={id:"bamboo-shadow",name:"竹影窗棂",aspect:"3:4",maxPixels:14e5,create:function(e,t,o){return a.BambooShadow.create(e,t,o)}}})(window);

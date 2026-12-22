@@ -1,0 +1,1 @@
+{"templateId":"long-play","name":"慢转","version":"0.7.0","aspect":"3:4","logicalSize":[768,1024],"maxPixels":786432,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"Long Play WenKai","file":"assets/wenkai.woff2","sample":"窗外的风又吹过来","license":"LXGW WenKai，SIL Open Font License 1.1，沿用《林间光隙》字库，授权文本见 style.css"}]}

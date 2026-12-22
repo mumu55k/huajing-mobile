@@ -1,0 +1,6 @@
+@font-face {
+  font-family: "Starpass Serif";
+  src: url("assets/words.ttf") format("truetype");
+  font-display: swap;
+}
+body[data-template="starpass"] { background: #06152c; }

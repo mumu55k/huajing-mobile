@@ -1,0 +1,2 @@
+@font-face { font-family: "soda-pop Ink"; src: url("assets/type.woff2") format("woff2"); font-display: swap; }
+body[data-template="soda-pop"] { background: #00d2e3; }

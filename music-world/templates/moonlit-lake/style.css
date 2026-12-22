@@ -1,0 +1,9 @@
+@font-face {font-family:"Lake Brush";src:url("assets/ink.woff2") format("woff2");font-display:swap;}
+@font-face {font-family:"Lake Hand";src:url("assets/kai.woff2") format("woff2");font-display:swap;}
+body[data-template="moonlit-lake"] {
+  background: radial-gradient(circle at 50% 42%, #131820 0%, #090b0f 75%, #040507 100%);
+}
+
+body[data-template="moonlit-lake"] #mw-stage {
+  box-shadow: 0 24px 72px rgba(0, 0, 0, 0.65);
+}

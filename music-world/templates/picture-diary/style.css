@@ -1,0 +1,18 @@
+@font-face {
+  font-family: "MW WenKai";
+  src: url("assets/fonts/mw-wenkai.woff2") format("woff2");
+  font-display: block;
+}
+:root { color-scheme: light; }
+body[data-template="picture-diary"] {
+  font-family: "MW WenKai", "Kaiti SC", "KaiTi", serif;
+  background: radial-gradient(ellipse at 50% 40%, #3b4a41 0%, #25302a 70%, #1c241f 100%);
+  -webkit-user-select: none; user-select: none;
+}
+body[data-template="picture-diary"] #mw-stage { box-shadow: 0 18px 60px rgba(0,0,0,.45), 0 2px 6px rgba(0,0,0,.3); }
+@font-face {
+  font-family: "RF-picture-diary-Mochi";
+  src: url("assets/refrain-mochi.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}

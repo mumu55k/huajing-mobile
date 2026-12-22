@@ -1,0 +1,1 @@
+{"templateId":"cosmic-letters","name":"宇宙的来信","version":"3.0.0","aspect":"3:4","logicalSize":[900,1200],"maxPixels":1400000,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"CL Serif","file":"assets/serif.woff2","license":"SIL OFL 1.1 (Noto Serif SC，沿用仓库 dawn-pavilion 子集)","coverage":"GB2312 + ASCII，繁体回落系统字体","sample":"宇宙的来信"}]}

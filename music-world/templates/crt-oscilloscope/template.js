@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["crt-oscilloscope"]={id:"crt-oscilloscope",name:"示波器之诗",aspect:"3:4",maxPixels:14e5,create:function(e,c,s){return t.CrtOscilloscope.create(e,c,s)}}})(window);

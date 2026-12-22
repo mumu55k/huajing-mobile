@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["porcelain-blue"]={id:"porcelain-blue",name:"青花瓷釉",aspect:"3:4",maxPixels:14e5,create:function(e,a,l){return t.PorcelainBlue.create(e,a,l)}}})(window);

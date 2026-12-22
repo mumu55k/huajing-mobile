@@ -1,0 +1,1 @@
+{"templateId":"starpass","name":"向前","version":"1.1.0","aspect":"3:4","logicalSize":[768,1024],"maxPixels":786432,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"Starpass Serif","file":"assets/words.ttf","sample":"前行","license":"Refrain Opera 子集，SIL OFL 1.1，见 assets/refrain-OFL.json"}]}

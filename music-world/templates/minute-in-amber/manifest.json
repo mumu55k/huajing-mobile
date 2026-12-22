@@ -1,0 +1,1 @@
+{"templateId":"minute-in-amber","name":"午后余温","version":"1.0.0","aspect":"3:4","logicalSize":[768,1024],"maxPixels":786432,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"Amber Serif","file":"assets/porcelain.ttf","sample":"倒数","license":"Noto Serif SC · SIL OFL 1.1 · 650 subset"}]}

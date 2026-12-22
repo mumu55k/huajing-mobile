@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["thermal-poem"]={id:"thermal-poem",name:"热敏诗笺",aspect:"3:4",maxPixels:14e5,create:function(e,a,m){return t.ThermalPoem.create(e,a,m)}}})(window);

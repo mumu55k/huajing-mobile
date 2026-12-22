@@ -1,0 +1,8 @@
+@font-face {
+  font-family: "TW WenKai";
+  src: url("assets/fonts/tw-wenkai.woff2") format("woff2");
+  font-display: block;
+}
+body[data-template="tide-writing"] {
+  background: radial-gradient(ellipse at 50% 38%, #3a2a2c 0%, #1a1214 70%, #0b0809 100%);
+}

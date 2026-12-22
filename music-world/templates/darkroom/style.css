@@ -1,0 +1,6 @@
+@font-face {
+  font-family: "Darkroom Serif";
+  src: url("assets/serif.woff2") format("woff2");
+  font-display: swap;
+}
+body[data-template="darkroom"] { background: #0a0504; }

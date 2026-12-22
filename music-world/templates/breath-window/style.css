@@ -1,0 +1,8 @@
+@font-face {
+  font-family: "BW WenKai";
+  src: url("assets/fonts/bw-wenkai.woff2") format("woff2");
+  font-display: block;
+}
+body[data-template="breath-window"] {
+  background: radial-gradient(ellipse at 50% 40%, #1d2230 0%, #0e1118 70%, #07080c 100%);
+}

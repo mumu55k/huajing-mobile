@@ -1,0 +1,1 @@
+(function(t){"use strict";var e=t.MW=t.MW||{};e.templates=e.templates||{};e.templates["gold-kintsugi"]={id:"gold-kintsugi",name:"金缮瓷韵",aspect:"3:4",maxPixels:14e5,create:function(t,i,n){return e.GoldKintsugi.create(t,i,n)}}})(window);

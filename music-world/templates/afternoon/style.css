@@ -1,0 +1,6 @@
+@font-face {
+  font-family: "RF-afternoon-Still";
+  src: url("assets/refrain-still.woff2") format("woff2");
+  font-display: swap;
+}
+body[data-template="afternoon"] { background: #d9cdb8; }

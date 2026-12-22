@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["solar-eclipse"]={id:"solar-eclipse",name:"日全食冕",aspect:"3:4",maxPixels:14e5,create:function(e,a,s){return t.SolarEclipse.create(e,a,s)}}})(window);

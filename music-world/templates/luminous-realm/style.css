@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "MW WenKai";
+  src: url("assets/fonts/mw-wenkai.woff2") format("woff2");
+  font-display: block;
+}
+/* 画面只在宿主 canvas（#mw-stage）里；这里只给页面底色和画布外光晕 */
+body[data-template="luminous-realm"] {
+  background: radial-gradient(ellipse at 50% 45%, #0c1428 0%, #05070f 75%, #020308 100%);
+}
+body[data-template="luminous-realm"] #mw-stage { box-shadow: 0 0 80px rgba(60, 140, 220, .18), 0 20px 70px rgba(0, 0, 0, .6); }

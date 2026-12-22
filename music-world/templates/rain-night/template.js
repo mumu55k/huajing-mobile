@@ -1,0 +1,1 @@
+(function(t){"use strict";var e=t.MW=t.MW||{};function a(t,a,i){var r="templates/rain-night/";var n=e.RN.create(t,a,{base:r,params:i&&i.params});n.resize(t.width,t.height,t.clientWidth,t.clientHeight);return n}e.templates=e.templates||{};e.templates["rain-night"]={create:a}})(window);

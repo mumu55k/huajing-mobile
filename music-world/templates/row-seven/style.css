@@ -1,0 +1,6 @@
+@font-face {
+  font-family: "RF-row-seven-Opera";
+  src: url("assets/refrain-opera.woff2") format("woff2");
+  font-display: swap;
+}
+body[data-template="row-seven"] { background: #060c0e; }

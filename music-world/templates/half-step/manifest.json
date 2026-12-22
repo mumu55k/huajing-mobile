@@ -1,0 +1,1 @@
+{"templateId":"half-step","name":"差半步","version":"1.0.0","aspect":"3:4","logicalSize":[768,1024],"maxPixels":786432,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"Step Serif","file":"assets/ink.ttf","sample":"红色高跟鞋","license":"SIL OFL 1.1 (Noto Serif SC, 840, subset)"}]}

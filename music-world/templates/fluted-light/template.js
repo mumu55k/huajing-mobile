@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["fluted-light"]={create:function(e,n,r){if(!t.FL||typeof t.FL.create!=="function"){throw new Error("fluted-light: core engine missing")}return t.FL.create(e,n,r)}}})(window);

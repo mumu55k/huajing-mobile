@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'FL Sans';
+  src: url('assets/fonts/fl-notosans-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="fluted-light"] {
+  background: radial-gradient(circle at 50% 42%, #131110 0%, #090809 74%, #040405 100%);
+}
+
+body[data-template="fluted-light"] #mw-stage {
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+}

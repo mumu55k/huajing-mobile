@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};var r=e.document&&e.document.currentScript;var a=r&&r.src?r.src.replace(/[^/]*$/,""):t.flat?"./":"templates/sunset-ride/";function s(e,r,s){return t.SR.create(e,r,{base:a,params:s&&s.params})}t.templates=t.templates||{};t.templates["sunset-ride"]={create:s}})(window);

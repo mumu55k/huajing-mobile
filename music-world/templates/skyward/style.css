@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "Skyward Ink";
+  src: url("assets/ink.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Skyward Brush";
+  src: url("assets/brush.woff2") format("woff2");
+  font-display: swap;
+}
+body[data-template="skyward"] { background: #050e1a; }

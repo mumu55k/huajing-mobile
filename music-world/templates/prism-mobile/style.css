@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'PM Sans';
+  src: url('assets/fonts/pm-notosans-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="prism-mobile"] {
+  background: radial-gradient(circle at 50% 36%, #e7dfd4 0%, #cfc4b6 76%, #b2a696 100%);
+}
+
+body[data-template="prism-mobile"] #mw-stage {
+  box-shadow: 0 28px 76px rgba(42, 34, 26, 0.28);
+}

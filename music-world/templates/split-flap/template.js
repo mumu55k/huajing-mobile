@@ -1,0 +1,1 @@
+(function(t){"use strict";var a=t.MW=t.MW||{};a.templates=a.templates||{};a.templates["split-flap"]={create:function(t,e,p){return a.SplitFlap.create(t,e,{params:p&&p.params})}}})(window);

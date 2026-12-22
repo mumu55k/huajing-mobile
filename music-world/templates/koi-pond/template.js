@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["koi-pond"]={id:"koi-pond",name:"锦鲤清池",aspect:"3:4",maxPixels:14e5,create:function(e,n,a){return t.KoiPond.create(e,n,a)}}})(window);

@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["sun-carved"]={create:function(e,n,r){if(!t.SC||typeof t.SC.create!=="function"){throw new Error("sun-carved: core engine missing")}return t.SC.create(e,n,r)}}})(window);

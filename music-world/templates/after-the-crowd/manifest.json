@@ -1,0 +1,1 @@
+{"templateId":"after-the-crowd","name":"散场","version":"1.0.0","aspect":"3:4","logicalSize":[768,1024],"maxPixels":800000,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"Crowd Song","file":"assets/serif.woff2","license":"SIL OFL 1.1 (Noto Serif SC Light 子集，沿用《银幕》字体)","coverage":"GB2312、ASCII、常用标点，其他字形回落系统字体","sample":"人潮散去，雨还在下"}]}

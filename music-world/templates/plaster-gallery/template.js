@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["plaster-gallery"]={create:function(e,r,n){if(!t.PG||typeof t.PG.create!=="function"){throw new Error("plaster-gallery: core engine missing")}return t.PG.create(e,r,n)}}})(window);

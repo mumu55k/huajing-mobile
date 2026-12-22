@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'AV Sans';
+  src: url('assets/fonts/av-notosans-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body[data-template="aurora-veil"] {
+  background: radial-gradient(circle at 50% 32%, #0d1d30 0%, #060b16 74%, #02040a 100%);
+}
+
+body[data-template="aurora-veil"] #mw-stage {
+  box-shadow: 0 28px 84px rgba(0, 0, 0, 0.78);
+}
+@font-face {
+  font-family: "RF-aurora-veil-Air";
+  src: url("assets/refrain-air.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}

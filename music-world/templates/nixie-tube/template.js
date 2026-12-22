@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["nixie-tube"]={id:"nixie-tube",name:"辉光管时钟",aspect:"3:4",maxPixels:14e5,create:function(e,i,a){return t.NixieTube.create(e,i,a)}}})(window);

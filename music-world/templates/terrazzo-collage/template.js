@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["terrazzo-collage"]={id:"terrazzo-collage",name:"水磨石拼贴",aspect:"3:4",maxPixels:14e5,create:function(e,a,r){return t.TerrazzoCollage.create(e,a,r)}}})(window);

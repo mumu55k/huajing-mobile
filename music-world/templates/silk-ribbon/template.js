@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["silk-ribbon"]={id:"silk-ribbon",name:"丝绸流韵",aspect:"3:4",maxPixels:14e5,create:function(e,i,n){return t.SilkRibbon.create(e,i,n)}}})(window);

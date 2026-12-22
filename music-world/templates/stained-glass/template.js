@@ -1,0 +1,1 @@
+(function(e){"use strict";var t=e.MW=e.MW||{};t.templates=t.templates||{};t.templates["stained-glass"]={id:"stained-glass",name:"彩绘花窗",aspect:"3:4",maxPixels:14e5,create:function(e,a,s){return t.StainedGlass.create(e,a,s)}}})(window);

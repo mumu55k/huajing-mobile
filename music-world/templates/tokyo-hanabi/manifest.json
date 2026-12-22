@@ -1,0 +1,1 @@
+{"templateId":"tokyo-hanabi","name":"东京花火","version":"1.0.1","aspect":"adaptive","logicalSize":[900,1200],"maxPixels":1300000,"scripts":["template.js"],"styles":["style.css"],"fonts":[{"family":"tokyo-hanabi Song","file":"assets/serif.woff2","sample":"风景入歌","license":"Noto Serif SC 子集，SIL OFL 1.1，见 assets/OFL.json"}]}
